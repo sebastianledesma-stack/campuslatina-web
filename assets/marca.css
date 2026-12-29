@@ -290,6 +290,13 @@ p{text-wrap:pretty}
 .pie ul{list-style:none;padding:0;display:grid;gap:10px;font-size:15px}
 .pie ul a{text-decoration:none}
 .pie ul a:hover{color:var(--accent)}
+/* Redes: cuadrados de esquinas rectas en agua sobre petróleo noche; se llenan al pasar el cursor.
+   Un <span> en lugar de un <a> es una red que todavía no tiene cuenta: se ve apagada y no se puede tocar. */
+.pie .redes{display:flex;gap:12px;margin-top:var(--space-4)}
+.redes a,.redes li>span{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--accent);color:var(--accent);transition:background-color .15s,color .15s}
+.redes li>span{border-color:var(--rule);color:var(--ink-muted)}
+.pie .redes a:hover{background:var(--accent);color:var(--on-accent)}
+.redes a:hover g{stroke:var(--accent)}
 .pie-base{margin-top:var(--space-7);padding-top:var(--space-4);border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-3);font-size:13px;color:var(--ink-muted)}
 @media(max-width:760px){.pie-grid{grid-template-columns:1fr 1fr}.pie-grid>:first-child{grid-column:1/-1}}
 
